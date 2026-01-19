@@ -1,0 +1,95 @@
+<html>
+<head>
+    <title>Experiment 1.1</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px 40px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: darkblue;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #002a80;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Inline CSS (kept as requested) -->
+        <h1 style="text-align:center; color: darkblue;">
+            <u><i><b>Student Registration Form</b></i></u>
+        </h1>
+
+        <form action="#">
+            <label>Name:</label><br>
+            <input type="text" required pattern="[A-Za-z ]{3,}">
+            <br><br>
+
+            <label>Age:</label><br>
+            <input type="number" required min="5" max="100">
+            <br><br>
+
+            <label>Email:</label><br>
+            <input type="email" required>
+            <br><br>
+
+            <button>Submit</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
